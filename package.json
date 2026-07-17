@@ -1,0 +1,17 @@
+{
+  "name": "gridquest-api",
+  "version": "2.0.0",
+  "description": "GridQuest API — Cloudflare Workers AI powered agent microservices platform",
+  "main": "worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "keywords": ["cloudflare-workers", "ai", "api", "agents", "n8n", "langchain", "llm"],
+  "author": "Dr. Shadow",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
