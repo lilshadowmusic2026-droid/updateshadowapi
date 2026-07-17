@@ -1,0 +1,18 @@
+name = "gridquest-api"
+main = "worker.js"
+compatibility_date = "2026-07-17"
+compatibility_flags = ["nodejs_compat"]
+
+[ai]
+binding = "AI"
+
+[vars]
+ENVIRONMENT = "production"
+VERSION = "2.0.0"
+
+[[routes]]
+pattern = "gridquestx402.website/v1/*"
+zone_name = "gridquestx402.website"
+
+[placement]
+mode = "smart"
